@@ -1,8 +1,8 @@
 export default {
   // List URLs here directly
   urlsToPing: [
-    "https://example1.com",
-    "https://example2.com",
+    "https://bot-5y18.onrender.com",
+    "https://tgrtmps.onrender.com",
     // Add more URLs as needed
   ],
 
